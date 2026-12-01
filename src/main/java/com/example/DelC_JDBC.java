@@ -7,13 +7,13 @@ With adding result.getInt(3/4); in the list IO.println would it be possible to p
  */
 public class DelC_JDBC {
 
-    static final String url = "jdbc:mysql://localhost:3306/vetclinic";
-
     static void main () {
-        String username = System.getenv("MYSQL_USER"); // Benutzername aus Umgebungsvariable
-        String password = System.getenv("MYSQL_PASS"); // Passwort aus Umgebungsvariable
+        Connection conn = DbConnector.connect();
+        if (conn == null) {
+            return;
+        }
 
-        try (Connection conn = DriverManager.getConnection(url, username, password)) {
+        try (conn) {
             String sql = "select * from pet";
             try (PreparedStatement ps = conn.prepareStatement(sql);
             ResultSet result = ps.executeQuery(sql)){
