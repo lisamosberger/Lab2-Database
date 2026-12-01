@@ -15,8 +15,8 @@ public class DelC_JDBC {
 
         try (Connection conn = DriverManager.getConnection(url, username, password)) {
             String sql = "select * from pet";
-            try (Statement statement = conn.createStatement();
-            ResultSet result = statement.executeQuery(sql)){
+            try (PreparedStatement ps = conn.prepareStatement(sql);
+            ResultSet result = ps.executeQuery(sql)){
                 while (result.next()){
                  IO.println(result.getInt(1) + "  | " + result.getString(2));
                 }
