@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/Database/vetclinic.sql" value="0b0ec240-5ce1-450b-a577-a5c6acab30ad" />
+    <file url="file://$PROJECT_DIR$/src/main/java/com/example/DelC_JDBC.java" value="0b0ec240-5ce1-450b-a577-a5c6acab30ad" />
+  </component>
+</project>
