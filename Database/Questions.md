@@ -24,6 +24,36 @@ value ('Fred Karlsson', '070-111 11 11');
 ```
 `[23000][1062] Duplicate entry '070-111 11 11' for key 'owner.owner_phone'`
 
+## Part C: Connecting Java to the database
+
+**Task 7** List all pets with JDBC and with JPA and compare the SQL.
+
+**SQL from the JDBC**
+
+```sql 
+select * from pet
+```
+
+**SQL logged from JPA**
+```sql
+[Hibernate]
+select
+    p1_0.pet_id,
+    p1_0.pet_name,
+    s1_0.species_id,
+    s1_0.species_name
+from
+    pet p1_0
+        join
+    species s1_0
+    on s1_0.species_id=p1_0.species_id
+```
+
+**Differences:** 
+In JDBC I write the SQL myself, which can lead to errors in my own spelling. `select * from pet` get every column from pet, including `owner_id` and `species_id`, but I only print the ID and name. I read the values manually from the ResultSet.
+In JPA I write a JPQL query with the `pet` and `species` entity and Hibernate generates the SQL automatically. It only selects the mapped columns, which means no useless additional information that is not asked for. I also used Join fetch for adding to every pet it's species. Hibernates uses p1_0, s1_0 and creates objects in java. 
+For this project JDBC is easier to use, I write the SQL myself and see what happens. JPA needs more setup, but is less writing in bigger projects and fewer chances for spelling mistakes in SQL. 
+
 ## Part D: Advanced (VG)
 
 **Task 10** When not to normalize  
