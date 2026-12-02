@@ -91,8 +91,8 @@ Lab2-Database/
 - [X] Task 6: Transaction with `insert`, `update`and `commit`
 
 **PART C: Java against the database**
-- [ ] Task 7: List all pets with JDBC and with JPA/Hibernate (with SQL logging)
-- [ ] Task 8: `findPetsByName(String name` with `PreparedStatement`
+- [X] Task 7: List all pets with JDBC and with JPA/Hibernate (with SQL logging)
+- [X] Task 8: `findPetsByName(String name` with `PreparedStatement`
 
 **PART D: Advanced (VG)**
 - [X] Task 9: `species`table and forgein key in `Pet`
