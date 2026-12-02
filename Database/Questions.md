@@ -68,7 +68,7 @@ Before the change, the species table was stored as text in every pet row, which 
 This prevents an **update** anomaly, if a species name has to be changed or a typing mistake needs to be fixed we only update one row instead of one by one. Some rows could be missed and the same species could end up with different names in the database. Using an extra table prevents from this anomaly. 
 
 **Task 10** When not to normalize  
-**Normalization** means organizing data a database so that each piece of information 
+**Normalization** means organizing data in a database so that each piece of information 
 is stored only once. We split the data into several tables and connect them with 
 keys. This avoids repeated data and mistakes when we update, add or delete data.
 
