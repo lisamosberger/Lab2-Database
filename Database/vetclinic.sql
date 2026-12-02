@@ -64,14 +64,22 @@ select count(*) from pet;
 select count(*) from visit;
 
 -- Task 5: Breaking against two rules
+
 /*
-- Fee can't be below 0:
+ -- Foreign key: pet_id 999 does not exist
+insert into visit (visit_date, diagnosis, fee, pet_id)
+values ('2027.01.01','testVisit', 100, 999);
+
+ */
+
+/*
+-- Fee can't be below 0:
 insert into visit (visit_date, diagnosis, fee, pet_id)
 value ('2026-03-15', 'Vaccination', -200, (select pet_id from Pet where pet_name = 'Rex'));
  */
 
 /*
-- Phone number can't be a dublicate
+-- Phone number can't be a dublicate
 insert into owner ( owner_name, owner_phone)
 value ('Fred Karlsson', '070-111 11 11');
  */

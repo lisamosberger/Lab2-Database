@@ -10,6 +10,13 @@ rows then the same person will have different phone numbers, and we don't know w
 
 **Task 5** Break against two rules, show the error message.
 
+**Foreign key, a visit must belong to an existing pet**
+```sql
+insert into visit (visit_date, diagnosis, fee, pet_id)
+values ('2027.01.01','testVisit', 100, 999);
+```
+`[23000][1452] Cannot add or update a child row: a foreign key constraint fails (`vetclinic`.`visit`, CONSTRAINT `visit_ibfk_1` FOREIGN KEY (`pet_id`) REFERENCES `pet` (`pet_id`)`
+
 **Fee can't be below 0:**
 ```sql 
 insert into visit (visit_date, diagnosis, fee, pet_id)
