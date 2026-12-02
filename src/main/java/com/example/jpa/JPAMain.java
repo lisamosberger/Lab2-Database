@@ -1,4 +1,4 @@
-package com.example.delC_JPA;
+package com.example.jpa;
 
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.EntityManagerFactory;

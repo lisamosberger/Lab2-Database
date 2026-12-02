@@ -61,13 +61,20 @@ Lab2-Database/
 ├───.idea
 ├───.mvn
 ├───Database
-│   ├───Questions.md  (Task 1, 5, 10) 
+│   ├───Questions.md  (Task 1, 5, 7, 10) 
 │   └───vetclinic.sql (Task 2, 3, 4, 6, 9)
 └───src
     └───main
        ├───java
-       │   └───org
-       │       └───example
+       │   └───com.example
+       │            ├───jdbc
+       │            │    ├───DbConnector  (connects to database) 
+       │            │    └───DelC_JDBC (Task 7, 8 -> comparing in Questions.md) 
+       │            └───jpa
+       │                 ├───JPAMain (Task 7 -> comparing in Questions.md) 
+       │                 ├───Pet (Entity)
+       │                 └───Species (Entity)
+       │
        └───resources
 ```
 

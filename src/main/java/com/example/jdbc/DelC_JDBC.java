@@ -1,4 +1,4 @@
-package com.example;
+package com.example.jdbc;
 
 import java.sql.*;
 /*
