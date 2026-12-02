@@ -59,9 +59,9 @@ create trigger visit_date_cant_be_before_today
 end $$
 delimiter ;
 
-select count(*) from owner;
-select count(*) from pet;
-select count(*) from visit;
+select count(*) from owner; -- shows 5
+select count(*) from pet; -- shows 5
+select count(*) from visit; -- shows 7
 
 -- Task 5: Breaking against two rules
 
