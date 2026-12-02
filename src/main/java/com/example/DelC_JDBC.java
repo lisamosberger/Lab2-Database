@@ -2,7 +2,7 @@ package com.example;
 
 import java.sql.*;
 /*
-Connects to the vetclinic database and prints only the pet ID and it's name. But gets every information from pet.
+Connects to the vetclinic database and prints only the Pet ID and it's name. But gets every information from Pet.
 With adding result.getInt(3/4); in the list IO.println would it be possible to print also the owner_id and the species_id.
  */
 public class DelC_JDBC {
@@ -22,14 +22,14 @@ public class DelC_JDBC {
                 }
             }
 
-            String name = IO.readln("Name the pet you are looking for: ");
+            String name = IO.readln("Name the Pet you are looking for: ");
             findPets(conn, name);
 
         } catch (SQLException e) {
             IO.println(e);
         }
 
-    }
+    } 
 
     static void findPets(Connection conn, String name) {
         String sql = "select pet_id, pet_name from pet where pet_name = ?";

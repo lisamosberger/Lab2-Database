@@ -67,7 +67,7 @@ select count(*) from visit;
 /*
 - Fee can't be below 0:
 insert into visit (visit_date, diagnosis, fee, pet_id)
-value ('2026-03-15', 'Vaccination', -200, (select pet_id from pet where pet_name = 'Rex'));
+value ('2026-03-15', 'Vaccination', -200, (select pet_id from Pet where pet_name = 'Rex'));
  */
 
 /*
@@ -76,7 +76,7 @@ insert into owner ( owner_name, owner_phone)
 value ('Fred Karlsson', '070-111 11 11');
  */
 
--- Task 6: insert a new owner and move a pet to the new owner.
+-- Task 6: insert a new owner and move a Pet to the new owner.
 select p.pet_name, p.species, o.owner_id, o.owner_name
 from pet p join owner o on o.owner_id = p.owner_id;
 
@@ -93,7 +93,7 @@ commit;
 select p.pet_name, p.species, o.owner_id, o.owner_name
 from pet p join owner o on o.owner_id = p.owner_id;
 
--- Task 9: species table and forgein key in pet
+-- Task 9: species table and forgein key in Pet
 create table if not exists species (
     species_id int auto_increment primary key,
     species_name varchar(50) not null unique
